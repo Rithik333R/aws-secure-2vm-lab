@@ -1,0 +1,3 @@
+my_ip_cidr   = "x.x.x.x/32"
+vm1_key_name = "your-windows-key-pair"
+vm2_key_name = "your-linux-key-pair"
